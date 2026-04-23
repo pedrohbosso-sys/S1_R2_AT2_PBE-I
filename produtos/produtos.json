@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "categoria": "Vestimenta",
+        "nome": "Camisa de Seleção",
+        "preco": 758.0
+    },
+    {
+        "id": 2,
+        "categoria": "Calçado",
+        "nome": "Chuteira",
+        "preco": 299.90
+    }
+]

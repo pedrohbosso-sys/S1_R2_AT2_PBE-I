@@ -1,0 +1,20 @@
+[
+    {
+        "id": 5001,
+        "Data": "2026-04-14",
+        "Valor_Total": 299.70,
+        "Peso_KG": 2.5,
+        "Status_Fragil": true,
+        "Valor_Declarado": 299.70,
+        "Status": "Em transporte",
+        "Transportadora": "Correios",
+        "Codigo_Rastreio": "BR123456789",
+        "Endereco_Entrega": {
+            "Rua": "Rua das Flores",
+            "Numero": 123,
+            "Cidade": "Campinas",
+            "Estado": "SP",
+            "CEP": "13000-000"
+        }
+    }
+]
